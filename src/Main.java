@@ -1,4 +1,5 @@
 public class Main {
+    // Projet de Theo et Mael 
     public static void main(String[] args) {
         System.out.println("Hello world!");
         System.out.println("Salut");
